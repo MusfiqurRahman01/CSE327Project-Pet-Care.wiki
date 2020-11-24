@@ -7,6 +7,7 @@ Md. Musfiqur Rahman, Shahed Ahmed, Rashidul Hasan Rifat
 
 ## Decisions:
 * Java programming language is selected for this project
+* Will select a suitable Framework based on project requirement. 
 
 ## Action:
 * Research about 2 Framework of java
