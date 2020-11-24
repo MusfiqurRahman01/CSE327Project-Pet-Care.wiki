@@ -1,7 +1,8 @@
 # Date/Location: 
 24-Nov-2020, Google Meet
 # Attendees: 
-Md. Musfiqur Rahman, Shahed Ahmed, Rashidul Hasan Rifat 
+Md. Musfiqur Rahman, Shahed Ahmed, Rashidul Hasan Rifat
+ 
 **Start Time:** 6.00pm
 **End Time:** 8.00pm
 
