@@ -6,8 +6,7 @@
 * we have 6 weeks to complete this project
 * Everyone requested to use git, github wiki, Trello, Slack for any update regrading this project
 
-## Decisions Taken:
- * We are going to use JAVA programming language for this project
+
 
 ## Decisions Needed:
 *  Decision needed about the frameworks (for implementation purposes) that the team will use in the project.
