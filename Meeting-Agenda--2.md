@@ -2,7 +2,7 @@
 04-Dec-2020, Google Meet
 
 ### Information Updates/Reminders:
-Today we have updated our Coding  
+Today we have identified our Coding Standard.  
 Also,we have also updated info on github wiki, Trello, Slack for any update regrading this project
  
 
