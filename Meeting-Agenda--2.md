@@ -7,7 +7,7 @@ Also,we have also updated info on github wiki, Trello, Slack for any update regr
  
 
 ### Decisions Needed:
-Decision needed about the frameworks (for implementation purposes) that the team will use in the project.
+Decision needed about the next task following what our Sir will instruct us (for implementation purposes) that the team will use in the project.
 
 ### General Items:
 Documentation Tools, Coding Standards. 
