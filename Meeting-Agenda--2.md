@@ -3,7 +3,7 @@
 
 ### Information Updates/Reminders:
 Today we have identified our Coding Standard.  
-Also,we have also updated info on github wiki, Trello, Slack for any update regrading this project
+Also,we have updated info on github wiki, Trello, Slack for any update regrading this project
  
 
 ### Decisions Needed:
