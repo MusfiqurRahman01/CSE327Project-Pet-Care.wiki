@@ -30,5 +30,5 @@ To define different variable, the key var was used along with taking different s
 
 ![abc](https://user-images.githubusercontent.com/68261346/103292105-5ecb0a00-4a17-11eb-8cea-677b08025f18.png)
 
-### Defining 
+
  
