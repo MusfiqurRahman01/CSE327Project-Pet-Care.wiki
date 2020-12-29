@@ -31,6 +31,6 @@ To define different variable, the key var was used along with taking different s
 ![abc](https://user-images.githubusercontent.com/68261346/103292105-5ecb0a00-4a17-11eb-8cea-677b08025f18.png)
 
 ### Framework: 
-Bootstrap is a potent front-end framework used to create modern websites and web apps. It's open-source and free to use, yet features numerous HTML and CSS templates for UI interface elements such as buttons and forms. Bootstrap also supports JavaScript extensions.
+In our project, Boostrap framework is used. Bootstrap is a potent front-end framework used to create modern websites and web apps. It's open-source and free to use, yet features numerous HTML and CSS templates for UI interface elements such as buttons and forms. Bootstrap also supports JavaScript extensions.
 
 Bootstrap employs a handful of important global styles and settings that you’ll need to be aware of when using it, all of which are almost exclusively geared towards the normalization of cross browser styles. 
