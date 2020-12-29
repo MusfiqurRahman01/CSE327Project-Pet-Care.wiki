@@ -23,7 +23,7 @@ To standardize the way we want to define our project purpose in a more specified
 ![Screenshot 2020-12-29 19 48 18 - Copy](https://user-images.githubusercontent.com/68261346/103292504-1c55fd00-4a18-11eb-8412-174c12d275ad.png)
 
 ### Defining var: 
-The <var> tag is used to defines a variable in programming or in a mathematical expression. The content inside is typically displayed in italic.
+The < var > tag is used to defines a variable in programming or in a mathematical expression. The content inside is typically displayed in italic.
 To define different variable, the key var was used along with taking different size array.
  
 < /var > 
