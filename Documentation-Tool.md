@@ -10,7 +10,7 @@ Follow the steps shown in the YouTube Video below to have an idea about how to g
 Link: https://www.youtube.com/watch?v=CJxMwbJPisw
 
 ## Source Code Documentation Example:
-<img width="217" alt="ss_wc_ExecuteJavaScript" src="https://user-images.githubusercontent.com/68261346/103293232-a8b4ef80-4a19-11eb-909c-3beda2761ccd.png">
+![jsxmldoc](https://user-images.githubusercontent.com/68261346/103293329-df8b0580-4a19-11eb-8c9e-4e2bf996c6d1.png)
 
 
 
