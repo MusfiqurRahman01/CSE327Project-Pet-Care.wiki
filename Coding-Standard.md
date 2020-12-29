@@ -13,7 +13,7 @@ Always use Capital Latter.
 A method is a block of code that performs a specific task.
 
 ### Defining div:
-The < div > tag defines a division or a section in an HTML document. The <div> tag is used as a container for HTML elements - which is then styled with CSS or manipulated with JavaScript. The <div> tag is easily styled by using the class or id attribute. 
+The < div > tag defines a division or a section in an HTML document. The <div> tag is used as a container for HTML elements - which is then styled with CSS or manipulated with JavaScript. The < div > tag is easily styled by using the class or id attribute. This one also supports the global attribute.
 To standardize the way we want to define our project purpose in a more specified way, we have followed some coding criteria. One of them is using Div. In such way: 
 
 < /div >
