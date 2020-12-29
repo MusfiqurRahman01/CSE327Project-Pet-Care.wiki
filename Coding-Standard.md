@@ -1,14 +1,16 @@
-# Coding Standards: **JAVA**
+# Coding Standards: **JAVASCRIPT, HTML**
 
 ## Naming Conventions:
 
 ### Variable Name:
-Camel case 
+Only small case 
 for more word try to use underscores
 
 ### Constants Name:
 Always use Capital Latter.
 
 ### Method Name:
-same as variable name convention.
+
+### Defining Div: 
+
  
