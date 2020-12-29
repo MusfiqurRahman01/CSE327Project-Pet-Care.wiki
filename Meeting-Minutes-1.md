@@ -7,7 +7,7 @@ Md. Musfiqur Rahman, Shahed Ahmed, Rashidul Hasan Rifat
 **End Time:** 8.00pm
 
 ## Decisions:
-* Java programming language is selected for this project
+* HTML and JAVASCRIPT languages are selected for this project
 * Will select a suitable Framework based on project requirement. 
 
 ## Action:
