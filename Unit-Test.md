@@ -22,8 +22,7 @@ for run the specific method with a particular input we can execute the test func
 ![Capture5](https://user-images.githubusercontent.com/51596372/103657274-e5da2e00-4f93-11eb-83c5-40749c7c98cf.PNG)
 
  
-### Test on pet care 
-![Capture1](https://user-images.githubusercontent.com/51596372/103656097-6009b300-4f92-11eb-86f7-289f41c92439.PNG)
+
 
 
 
