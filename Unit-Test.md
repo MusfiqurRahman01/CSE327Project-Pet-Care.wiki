@@ -20,6 +20,9 @@ for run the specific method with a particular input we can execute the test func
 ![Capture3](https://user-images.githubusercontent.com/51596372/103657192-c9d68c80-4f93-11eb-8180-cf338dd82256.PNG)
 
 ![Capture5](https://user-images.githubusercontent.com/51596372/103657274-e5da2e00-4f93-11eb-83c5-40749c7c98cf.PNG)
+## Result:
+![Capture7](https://user-images.githubusercontent.com/51596372/104329648-54c90100-5517-11eb-9450-e331338c67c8.PNG)
+
 
  
 
