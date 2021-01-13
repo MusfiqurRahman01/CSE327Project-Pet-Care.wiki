@@ -1,6 +1,7 @@
 # Documentation Tool: Revaxarts & JavaScript 
 
-## Revaxarts: Revaxarts is a web based documentation editor. Revaxarts is one of the famous document editor for HTML,CSS,JAVASCRIPT.
+## Revaxarts: 
+Revaxarts is a web based documentation editor. Revaxarts is one of the famous document editor for HTML,CSS,JAVASCRIPT.
 **Revaxart Editor Link:** https://revaxarts-themes.com/documenter/
 
 ## Some Example of Revaxarts:
